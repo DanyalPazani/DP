@@ -1,0 +1,253 @@
+/* GENERAL STYLES */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+
+  background-color: rgb(22, 38, 68); /* deep navy */
+  color: #fcfbef; /* softened cream for text */
+}
+
+/* MAIN CONTENT */
+.content {
+  margin-top: 25vh; /* balanced against fixed navbar */
+  background-color: rgba(250, 245, 220, 0.1); /* subtle cream tint */
+  padding: 2rem;
+  border-radius: 16px;
+  width: 70%;
+  max-width: 800px;
+  margin-bottom: 3rem;  
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+  color: #fcfbef; /* cream on navy */
+  text-shadow: 0 2px 6px rgba(0,0,0,0.5); /* improves readability */
+}
+
+
+.navbar {
+  width: 100vw;       /* full horizontal width */
+  height: 100px;       /* fixed vertical height */
+  background-color: #dfceaa;
+  display: flex;
+  align-items: center;       /* vertically center links */
+  justify-content: center;   /* center the links horizontally */
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 0 2rem;
+}
+
+.navbar a {
+  color: #000000; /* cream text */
+  text-decoration: none;
+  font-size: 1.4rem;
+  padding: 0.1rem 2rem;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background-color: #333;
+  color: #ffffff;
+}
+
+/* SOCIAL BUTTONS */
+.social-links {
+  margin-bottom: 3vh;
+  display: flex;
+  gap: 1rem;
+}
+
+.social-btn {
+  width: 50px;
+  height: 50px;
+  display: inline-block;
+  border-radius: 50%;
+  background-color: #000000; /* brown circle */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 70%;
+  transition: 0.3s;
+}
+
+.social-btn:hover {
+  background-color: #333;
+}
+
+/* Individual icons */
+.youtube { background-image: url('icons/youtube.svg'); }
+.instagram { background-image: url('icons/instagram.svg'); background-size: 85%; }
+.linkedin { background-image: url('icons/linkedin.svg'); background-size: 60%; }
+.github { background-image: url('icons/github.svg'); background-size: 65%; }
+
+/* CONTACT FORM */
+form {
+  background-color: rgba(31, 21, 21, 0.85); /* dark brown panel */
+  padding: 2rem 2.5rem 2rem 2rem; /* extra right padding */
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  margin: 3rem auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+form h1 {
+  margin-bottom: 1rem;
+  color: #fcfbef;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  box-sizing: border-box; /* ensures padding is included in width */
+  border: none;
+  border-radius: 6px;
+  background-color: #fcfbef;
+  color: #362c2c;
+  font-size: 1rem;
+}
+
+
+form button {
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  background-color: #1f1515;
+  color: #fffdd0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #333;
+  color: #ffffff;
+}
+
+/* BACK LINKS */
+.back-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #fffdd0;
+  text-decoration: none;
+  background-color: #3d3232;
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+.back-link:hover {
+  background-color: #575555;
+  color: #ffffff;
+}
+
+
+
+
+/* Logo on the far left, vertically centered */
+.logo {
+  position: absolute;
+  left: 2rem;
+  top: 50%;                 
+  transform: translateY(-50%); /* perfectly center vertically */
+}
+
+.logo img {
+  height: 50px; /* adjust to fit navbar */
+  width: auto;
+}
+
+/* Links stay centered */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+
+.nav-links a {
+  color: #f5f5dc; /* cream */
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* Only for homepage main text */
+body.homepage h1 {
+  font-size: 4.5rem;        /* bigger heading */
+  margin-top: 25vh;         /* vertical spacing from top */
+  color: #f7f3e9;
+  text-shadow: 2px 4px 8px rgba(0,0,0,0.6); /* readable on background */
+  background: none;         /* remove content box */
+  padding: 0;               /* remove padding */
+  border-radius: 0;         /* remove rounded corners */
+  width: auto;
+  text-align: center;
+}
+
+/* Animate the two parts separately */
+body.homepage h1 span {
+  opacity: 0;          /* start invisible */
+  display: inline-block;
+}
+
+/* Animate all parts separately */
+body.homepage h1 span {
+  opacity: 0;          /* start invisible */
+  display: inline-block;
+}
+
+
+/* Part 1 animation: fade in first */
+.part1 {
+  animation: fadeIn 1.5s forwards; /* slower fade */
+}
+
+/* Part 2 animation: fade in after part1 */
+.part2 {
+  animation: fadeIn 1.5s forwards;
+  animation-delay: 1.5s; /* start after part1 finishes */
+}
+
+/* Part 3 animation: fade in after part2 */
+.part3 {
+  animation: fadeIn 1.5s forwards;
+  animation-delay: 3s; /* start after part2 finishes */
+}
+
+/* Keyframes for fade-in with slight upward movement */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body.about p {
+  text-align: left;
+}
