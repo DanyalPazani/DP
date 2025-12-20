@@ -9,3 +9,15 @@ if(form){
     form.reset();
   });
 }
+
+const hamburger = document.querySelector('.hamburger');
+const sidebar = document.querySelector('.sidebar');
+
+hamburger.addEventListener('click', () => {
+  if (sidebar.style.left === '0px') {
+    sidebar.style.left = '-250px'; // hide
+  } else {
+    sidebar.style.left = '0px'; // show
+  }
+});
+
